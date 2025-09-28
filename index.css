@@ -1,0 +1,272 @@
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+   width: 70%;
+   max-width: 800px;
+   margin: 0 auto;
+}
+
+.n_main{
+   display: flex;
+   justify-content: space-between;
+   padding: 18px;
+}
+
+.number{
+   display: flex;
+   justify-content: space-between;
+   gap: 50px;
+   .logos{
+      a{
+         text-decoration: none;
+         color: #1a1b1f;
+         cursor: pointer;
+         height: 20px;
+         width: 16px;
+         font-weight: 800;
+         img{
+            width: 16px;
+            height: 16px;
+         }
+      }
+      p{
+         color: #000000;
+         font-size: 13px;
+         font-weight: 400;
+      }
+   }
+}
+
+.oxiri{
+   display: flex;
+   justify-content: space-evenly;
+   gap: 8px;
+   .ozbek{
+      padding: 3px;
+      font-size: 18px;
+      font-weight: 800;
+   }
+}
+
+.n_header{
+   display: flex;
+   justify-content: flex-start;
+   gap: 24px;
+   padding-top: 18px;
+   padding-left: 7px;
+   padding-bottom: 18px;
+   a{
+      font-size: 18px;
+      font-weight: 800;
+      color: #000;
+      text-decoration: none;
+   }
+}
+
+
+.s_main{
+   margin-top: 50px;
+   h1{
+      font-weight: 900;
+      color: #000;
+      font-size: 40px;
+   }
+   .cards{
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+   }
+   .card{
+      border: none;
+      h4{
+         font-family: "Alan Sans", sans-serif;
+         font-weight: 800;
+         font-size: 17px;
+      }
+      p{
+         color: #000;
+         font-weight: 530;
+      }
+      a{
+         color: #000;
+         font-weight: 530;
+      }
+   }
+}
+
+.s_wrap{
+   margin: 40px 0px 0px;
+   display: grid;
+   grid-template-columns: repeat(3,1fr);
+   gap: 20px;
+   .card{
+      border: none;
+      background-color: #f5e8dc;
+      border-radius: 20px;
+      height: 500px;
+      margin-left: 0;
+      margin-right: 0;
+      padding-bottom: 20px;
+      img{
+         width: 100%;
+         height: 300px;
+      }
+      a{
+         color: #000;
+      }
+      h4{
+         font-family: "Alan Sans", sans-serif;
+      }
+      img{
+         border-top-left-radius: 20px;
+         border-top-right-radius: 20px;
+      }
+   }
+}
+.sect3{
+   margin-top: 80px;
+   h2{
+      font-weight: 900;
+      font-family: "Alan Sans", sans-serif;
+   }
+}
+
+.sect4{
+   padding: 60px 40px;
+   margin: 40px 0px;
+   background-color: #f5e8dc;
+   border-radius: 20px;
+   display: flex;
+   justify-content: space-evenly;
+   align-items: center;
+   img{
+      width: 374px;
+      height: 300px;
+   }
+}
+
+.sect5{
+   display: grid;
+   grid-template-columns: repeat(2,1fr);
+   margin: 10px 0px;
+   .s_left{
+      h3{
+         color: #000;
+      text-align: left;
+      font-family: "Alan Sans", sans-serif;
+      font-size: 22px;
+      font-weight: 900;
+      }
+      p{
+         font-size: 18px;
+         font-weight: 400;
+      }
+   }
+   .s_right{
+     h3{
+      color: #000;
+      text-align: left;
+      font-family: "Alan Sans", sans-serif;
+      font-size: 22px;
+      font-weight: 900;
+     }
+     p{
+        font-size: 18px;
+        font-weight: 400;
+     }
+   }
+}
+
+footer{
+   background-color: #65a17a;
+}
+
+.f_main{
+   padding-right: 420px;
+   display: flex;
+   justify-content: space-between;
+   padding-top: 40px;
+   h2{
+      color: #fff;
+      font-size: 20px;
+      font-weight: 700;
+   }
+   a{
+      color: #fff;
+      text-decoration: none;
+      cursor: pointer;
+      font-size: 16px;
+   }
+   a:hover{
+      text-decoration: underline;
+      color: #fff;
+   }
+}
+
+.f_header{
+   margin-top: 60px;
+   display: flex;
+   justify-content: space-between;
+   .fh_left{
+      h1{
+         color: #fff;
+         font-size: 32px;
+         font-weight: 700;
+      }
+   }
+}
+
+.f_section{
+   padding-top: 40px;
+   padding-bottom: 10px;
+   display: flex;
+   justify-content: space-between;
+   .fs_left{
+      a{
+         color: #fff;
+         text-decoration: none;
+         cursor: pointer;
+         font-size: 14px;
+      }
+      a:hover{
+         text-decoration: underline;
+         color: #fff;
+      }
+   }
+   .fs_right{
+      img{
+         width: 30px;
+         height: 30px;
+      }
+   }
+}
+
+.f_section2{
+   padding-bottom: 20px;
+   h4{
+      margin-top: 20px;
+      margin-bottom: 20px;
+      font-size: 14px;
+      font-weight: 400;
+      color: #fff;
+   }
+   p{
+      margin-top: 20px;
+      margin-bottom: 20px;
+      font-size: 14px;
+      font-weight: 400;
+      color: #fff;
+   }
+   a{
+      color: white;
+      text-decoration: none;
+      cursor: text;
+   }
+   a:hover{
+      color: #fff;
+   }
+}
